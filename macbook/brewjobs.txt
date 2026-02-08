@@ -1,0 +1,3 @@
+0 3 * * * mkdir -p ~/logs/cronjobs && /opt/homebrew/bin/brew update >> ~/logs/cronjobs/brew.log 2>&1
+0 4 * * * mkdir -p ~/logs/cronjobs && /opt/homebrew/bin/brew upgrade >> ~/logs/cronjobs/brew.log 2>&1
+0 5 * * *   /opt/homebrew/sbin/logrotate /Users/roman/logrotate_brew.conf
